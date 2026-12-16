@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бәйтерек 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="stage-loader" id="stageLoader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <div id="baiterek-canvas-container" class="canvas-container"></div>
+
+  <div class="minimal-dock">
+    <button class="mode-btn active" data-mode="golden">
+      <span class="mode-dot dot-gold"></span>
+      <span>Алтын сағат</span>
+    </button>
+    <button class="mode-btn" data-mode="night">
+      <span class="mode-dot dot-night"></span>
+      <span>Түн</span>
+    </button>
+    <button class="mode-btn" data-mode="holo">
+      <span class="mode-dot dot-holo"></span>
+      <span>Голограмма</span>
+    </button>
+    <span class="dock-sep"></span>
+    <button class="icon-btn active" id="btnAutoRotate" title="Авто-айналу">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+        <polyline points="21 3 21 9 15 9"/>
+      </svg>
+    </button>
+    <button class="icon-btn" id="btnResetCam" title="Камераны қайтару">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M3 12h3m12 0h3M12 3v3m0 12v3"/>
+      </svg>
+    </button>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
